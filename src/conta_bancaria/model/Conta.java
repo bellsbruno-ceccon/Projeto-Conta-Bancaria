@@ -97,13 +97,13 @@
 				
 			}
 			System.out.println("**********************************");
-			System.out.println(                                    );
+			System.out.println();
 			System.out.println("          DADOS DA CONTA          ");
 			System.out.printf("Número da Conta: %d%n", this.numero);
-			System.out.printf("Número da Conta: %d%n", this.agencia);
-			System.out.printf("Tipo da conta: %s%n", tipo);
-			System.out.printf("Número da Conta: %s%n", this.titular);
-			System.out.printf("Número da Conta: %.2f%n", this.saldo);
+			System.out.printf("Agência: %d%n", this.agencia);
+			System.out.printf("Tipo da Conta: %s%n", tipo);
+			System.out.printf("Titular: %s%n", this.titular);
+			System.out.printf("Saldo: R$ %.2f%n", this.saldo);
 			
 		}
 	
